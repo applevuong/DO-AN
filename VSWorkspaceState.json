@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BACKUP1",
+    "\\BACKUP1\\backup_laptrinhcsdl1",
+    "\\BACKUP1\\backup_laptrinhcsdl1\\DoAn",
+    "\\BACKUP1\\backup_laptrinhcsdl1\\DoAn\\Service References",
+    "\\BACKUP1\\Client - Copy",
+    "\\BACKUP1\\Client - Copy\\Backup",
+    "\\BACKUP1\\Client - Copy\\Backup\\Client",
+    "\\BACKUP1\\Client - Copy\\Backup\\Client\\bin",
+    "\\BACKUP1\\Client - Copy\\Client"
+  ],
+  "SelectedNode": "\\BACKUP1\\Client - Copy\\Client\\Form1.Designer.cs",
+  "PreviewInSolutionExplorer": false
+}
